@@ -1,0 +1,495 @@
+(kicad_sch
+(version 20250114)
+(generator "eeschema")
+(uuid "8a19ca21-d436-5316-ae5f-7e7f7328103d")
+(paper "A4")
+(title_block (title "Wireless Mouse | Upper main-click PCB Rev B") (rev "B"))
+(lib_symbols
+(symbol "Switch:SW_SPDT"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 -7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "SW_SPDT_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.651 0.254) (xy 1.651 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 2.54)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 -2.54)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SW_SPDT_1_1"
+			(rectangle
+				(start -3.175 3.81)
+				(end 3.175 -3.81)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -2.54 180)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x03"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x03_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Mechanical:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(symbol (lib_id "Switch:SW_SPDT") (at 67.310 63.500 0) (unit 1)
+      (in_bom yes) (on_board yes) (dnp no) (uuid "75e121bc-a31c-549b-8a06-48c25ce6ecc2")
+      (property "Reference" "SW1" (at 67.310 57.150 0) (effects (font (size 1.27 1.27))))
+      (property "Value" "Left Huano" (at 67.310 54.610 0) (effects (font (size 1.27 1.27))))
+      (pin "2" (uuid "bdb98ff3-6616-52d0-be67-d8f7b462f01f")) (pin "1" (uuid "c53fd78e-5595-5121-bee0-ea73a4badcb2")) (pin "3" (uuid "dab127a3-d70c-585b-8ab4-8cee28526e5e"))
+      (instances (project "Upper main-click PCB Rev B" (path "/8a19ca21-d436-5316-ae5f-7e7f7328103d" (reference "SW1") (unit 1)))))
+(wire (pts (xy 62.230 63.500) (xy 49.530 63.500))
+        (stroke (width 0) (type default)) (uuid "f715b539-ef4f-58cb-a8c2-68dd32216afd"))
+(label "GND" (at 49.530 63.500 0)
+        (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "7d5f77b9-9b7d-58c5-a1ba-7afe0e5b293e"))
+(no_connect (at 72.390 60.960) (uuid "66e108b7-d457-5ef2-be8d-1a24823ade62"))
+(wire (pts (xy 72.390 66.040) (xy 85.090 66.040))
+        (stroke (width 0) (type default)) (uuid "9d9b4cbf-cc23-5beb-ac72-80690088c96f"))
+(label "LEFT" (at 85.090 66.040 0)
+        (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "cada97fc-afaa-5cc7-a11d-36f09e2edd9d"))
+(symbol (lib_id "Switch:SW_SPDT") (at 67.310 91.440 0) (unit 1)
+      (in_bom yes) (on_board yes) (dnp no) (uuid "123909ee-da0e-5871-a71b-a54e54032e3f")
+      (property "Reference" "SW2" (at 67.310 85.090 0) (effects (font (size 1.27 1.27))))
+      (property "Value" "Right Huano" (at 67.310 82.550 0) (effects (font (size 1.27 1.27))))
+      (pin "2" (uuid "70415bce-72cd-5bef-9ba4-e97f710a2e4f")) (pin "1" (uuid "6e4a3528-98f8-5d51-9be0-2983b0776aef")) (pin "3" (uuid "426f631a-289b-5a28-9b12-05b0f901ff67"))
+      (instances (project "Upper main-click PCB Rev B" (path "/8a19ca21-d436-5316-ae5f-7e7f7328103d" (reference "SW2") (unit 1)))))
+(wire (pts (xy 62.230 91.440) (xy 49.530 91.440))
+        (stroke (width 0) (type default)) (uuid "e13aeccf-0bab-5b05-b025-43cbd24ad060"))
+(label "GND" (at 49.530 91.440 0)
+        (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "ee45095f-f5b9-594b-a6dc-7f12dd42498b"))
+(no_connect (at 72.390 88.900) (uuid "176ae43e-7d42-5ce2-89a9-5f4ab2458f57"))
+(wire (pts (xy 72.390 93.980) (xy 85.090 93.980))
+        (stroke (width 0) (type default)) (uuid "cf6255d7-2d89-516b-8176-8885a993860d"))
+(label "RIGHT" (at 85.090 93.980 0)
+        (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "7e305629-cc3d-55f0-be76-9b4c336d5f23"))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 210.82 69.85 0) (unit 1)
+ (in_bom yes) (on_board yes) (dnp no) (uuid "f6b95068-b28f-5ebd-9c59-48e604cb1c0a")
+ (property "Reference" "J1" (at 210.82 61.849999999999994 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "JST-PH 3-pin" (at 210.82 59.349999999999994 0) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "6a42a8a6-c9d8-5226-a056-3bb9a4d637b2")) (pin "2" (uuid "8b323820-a517-5cb0-9a0d-98df946afd22")) (pin "3" (uuid "2862e7c3-5b4e-5c72-b8d7-c00cedeedd21"))
+ (instances (project "Upper main-click PCB Rev B" (path "/8a19ca21-d436-5316-ae5f-7e7f7328103d" (reference "J1") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 128.270 130.810 0) (unit 1)
+      (in_bom yes) (on_board yes) (dnp no) (uuid "3021877f-c271-5f2a-a893-2880429d8e12")
+      (property "Reference" "H1" (at 128.270 124.460 0) (effects (font (size 1.27 1.27))))
+      (property "Value" "M2 clearance 2.35 mm" (at 128.270 121.920 0) (effects (font (size 1.27 1.27))))
+      
+      (instances (project "Upper main-click PCB Rev B" (path "/8a19ca21-d436-5316-ae5f-7e7f7328103d" (reference "H1") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 163.830 130.810 0) (unit 1)
+      (in_bom yes) (on_board yes) (dnp no) (uuid "783c416d-142b-56b7-bf43-7c18c426b6aa")
+      (property "Reference" "H2" (at 163.830 124.460 0) (effects (font (size 1.27 1.27))))
+      (property "Value" "M2 clearance 2.35 mm" (at 163.830 121.920 0) (effects (font (size 1.27 1.27))))
+      
+      (instances (project "Upper main-click PCB Rev B" (path "/8a19ca21-d436-5316-ae5f-7e7f7328103d" (reference "H2") (unit 1)))))
+(wire (pts (xy 205.740 67.310) (xy 193.040 67.310)) (stroke (width 0) (type default)) (uuid "21be6408-fefb-518c-a0a6-c7637a2eaa32"))
+(label "RIGHT" (at 193.040 67.310 0) (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "e54082e9-1685-507a-bbb9-6a5de61bef46"))
+(wire (pts (xy 205.740 69.850) (xy 193.040 69.850)) (stroke (width 0) (type default)) (uuid "308edd27-4657-5487-adc1-ac2e127b29bc"))
+(label "GND" (at 193.040 69.850 0) (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "1c48d931-48d5-5f75-9435-90918db34594"))
+(wire (pts (xy 205.740 72.390) (xy 193.040 72.390)) (stroke (width 0) (type default)) (uuid "33dac9db-e5b6-5b65-956b-dfd3f79b6e20"))
+(label "LEFT" (at 193.040 72.390 0) (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "a8fddf22-3727-5498-9bd1-6118a36d93cb"))
+(text "J1 carries right, common ground, and left. The inputs use pull-ups on the lower controller." (at 127 140 0) (effects (font (size 1.4 1.4))) (uuid "4e675aee-8938-5d6c-9211-b7e49cce5442"))
+(text "Encoder and middle-click harnesses plug into the lower carrier independently." (at 127 145 0) (effects (font (size 1.4 1.4))) (uuid "a62eb961-6d9e-5cf5-8eba-714d12a1b446"))
+(text "FR4 1.40 mm, solder on B.Cu. Huano common is at the plunger end." (at 127 150 0) (effects (font (size 1.4 1.4))) (uuid "7fca5466-f431-5aaf-8d8b-d20b77998688")))

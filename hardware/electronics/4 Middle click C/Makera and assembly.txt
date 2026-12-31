@@ -1,0 +1,124 @@
+Middle click Rev C   /   7 mm dome and underside JST-PH
+=======================================================
+
+Make one Rev C board. If you have already printed the Rev K dome rocker,
+reuse it. The included STL is the same file. If your installed rocker
+is Rev J for the red switch, print Rev K. Reuse the Rev D carrier, wheel,
+encoder PCB and keeper, upper board, M2 screws, pivot and return pins.
+
+This replaces the Rev B dome board. The straight 2-pin header now sits
+flush against bare FR4. Remove the previous instructions for the raised
+header from your build plan. No spacer, jumpers or second-side cuts.
+
+Before milling
+--------------
+Open Rev C - placement.png. With the extension pointing down and left,
+the rocker-facing copper is up. Use the 7 x 7 mm switch, about 0.50 mm
+high. Confirm that the upper-right and lower-left corner contacts are
+open at rest and close on press. This diagonal differs from Rev B.
+The other two terminals have separate solder lands. Check that the
+unmodified switch sits flat between the heads of your two M2 screws.
+The model allows a 3.70 mm head diameter, leaving 0.20 mm to the body
+on each side when centered.
+
+Makera Studio   /   Custom 3-Axis, Z1
+-------------------------------------
+Import Middle click Rev C - Copper up.dxf once, in millimeters. Keep all
+four layers together at 100%. Copper up. No mirroring. Use 30 x 30 mm
+or larger single-sided 1.40 mm FR4 over a spoilboard. Allow for clamps.
+XY zero at stock front left, Z zero on the copper. Surface level the
+blank for the shallow isolation cut. Verify placement before calculating.
+
+At the file origin, nominal drill centers in mm are
+    M2 pilots    (9.55,18.50) and (20.65,18.50)   11.10 apart
+    JST pins     (8.50,9.55)  and (10.50,9.55)     2.00 apart
+    Dome center  (15.10,18.50)                     no drill here
+
+Finished back-face outline is approximately 16.57 x 17.55 mm. The
+perimeter in the DXF is the tool centerline, offset outward by 0.22.
+With the specified cutter the top edge is tapered in by about 0.37 mm.
+
+Use the existing 30 degree included-angle engraving bit with 0.30 mm
+flat tip for operations 1 and 4. Depths below the copper in mm. Start
+depth 0. Clearance 15 and retract 3. Feeds and plunges in mm/min.
+
+1   ISOLATION_ON_VECTOR     four closed loops
+    2D Contour, On Vector, offset 0. End depth 0.050, step-down 0.10,
+    feed 500, plunge 200, 12000 rpm. Ramping off. No tabs.
+    Keep the copper inside the loops. The two runs close together
+    between the pin holes intentionally overlap their cut widths.
+
+2   DRILL_PH_0P8MM          two circles on the lower-left tab
+    2D Drilling, 0.80 drill, depth 1.70, 10000 rpm, plunge 200.
+
+3   DRILL_M2_PILOT_1MM      two widely spaced circles
+    2D Drilling, 1.00 drill, depth 1.70, 10000 rpm, plunge 200.
+
+4   PERIMETER_ON_VECTOR     one outside contour
+    2D Contour, On Vector, offset 0. End depth 1.650, step-down 0.20,
+    feed 100, plunge 40, 12000 rpm. Turn RAMPING OFF.
+    Use four rectangular tabs 2.40 wide by 0.55 high. Suggested runs
+    are the top edge, right edge, lower horizontal edge below the
+    stop, and long outer left edge of the connector extension.
+    Keep tabs off corners. Check all four remain in the final preview.
+
+Preview all cuts. Expect four copper loops, four holes and one perimeter.
+Check for unwanted diagonal cuts before running. The DXF contains
+geometry only. The generated toolpaths still need a Makera preview.
+
+Assembly
+--------
+1. Remove tabs and deburr. Support the board flat and manually enlarge
+   ONLY the two M2 pilots to 2.35 mm. Do not widen the two JST holes.
+   Check that all four switch lands are separate before soldering and
+   that neither JST pad connects to the background copper at the screws.
+2. Center the dome between the screw holes, copper side up. Use the
+   placement drawing to line up the four corner terminals. Solder the
+   switch first so the board can sit flat. Keep solder off the area
+   labeled STOP. Verify that pressing closes the two JST pads and
+   releasing opens them.
+3. Flip left to right. Insert the vertical 2-pin JST-PH from the bare
+   face. Seat it flush. The assumed 6.22 x 5.00 housing has a pin row
+   about 0.55 toward the mounting screws from its center. Dry-fit the
+   housing to the tab before soldering. Solder its pins from the copper
+   face and trim the exposed ends to about 0.8 mm above copper.
+4. With copper facing you and the extension at lower left, the INNER
+   (right) hole is click signal to motherboard J3.1. The OUTER (left)
+   hole is return to J3.2. Check by continuity rather than wire color.
+   Repeat the press and release test through the disconnected plug.
+5. Mate the plug with the shell removed. Support the tab while plugging
+   and unplugging. It is easiest to connect before fastening the board.
+   Seat on the original posts with the JST beneath the plain-axle end.
+   Guide the leads around the outside of the fixed carrier and then
+   rearward inside the thumb PCB. Check that the board sits flat.
+6. Fit the upper board and loaded Rev K rocker as usual. Insert the
+   existing 7.8 mm pivot and 7.4 mm lower stop pins. Both are 1.35 mm
+   diameter. Verify free wheel rotation, click and immediate release
+   with power disconnected, then repeat with the shell in place.
+
+What the model covers
+---------------------
+The rocker CAD uses a 0.10 mm initial gap in its nominal pose. The flat
+foot reaches the PCB at 2.10 degrees, about 0.51 mm of wheel-axis drop
+from nominal. The post center is then about 0.32 mm above copper. This
+is the design limit. Physical click point and release depend on solder
+height, dome travel, print finish and pivot play. If the switch stays
+closed or the stop lands before actuation, check the fit before applying
+more force.
+
+Open Rev C - assembly and harness.html locally and select Route to J3.
+Toggle the carrier and thumb PCB to see the available corridor. The
+model uses the H1 shell, Rev C thumb profile, hardware envelopes, Rev D
+fixed carrier, Rev K rocker and the elevated motherboard study. The
+mated connector is modeled at 8.5 mm below the bare face. Two modeled
+1.50 mm leads clear those obstacles along a sampled route. The paths
+measure about 63 mm for signal and 62 mm for return between plug exits.
+They exclude crimp allowance and service slack. These are not wire cut
+lengths. Wait for the final motherboard, battery and other harnesses
+before cutting wire. Actual wire stiffness and bend radius remain to
+be checked. The viewer shows simplified parts and omits copper traces.
+
+Source contains the DXF builder, independent copper check, placement
+drawing and Blender fit checks. Keep the original project directories
+for regeneration. Run boardC.py, Verify.py and Placement.py (Pillow)
+with Python, then Fit.py in Blender 5.2 background mode.

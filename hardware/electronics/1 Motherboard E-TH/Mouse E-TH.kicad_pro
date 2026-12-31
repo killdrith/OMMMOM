@@ -1,0 +1,35 @@
+{
+  "board": {
+    "design_settings": {
+      "meta": {
+        "version": 2
+      },
+      "rules": {
+        "min_clearance": 0.35,
+        "min_track_width": 0.35,
+        "min_copper_edge_clearance": 0.2,
+        "min_hole_clearance": 0.35,
+        "min_through_hole_diameter": 0.3,
+        "min_via_annular_width": 0.15
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.35,
+        "track_width": 0.36,
+        "via_diameter": 0.85,
+        "via_drill": 0.4
+      }
+    ],
+    "meta": {
+      "version": 3
+    }
+  },
+  "meta": {
+    "filename": "Mouse E-TH.kicad_pro",
+    "version": 1
+  }
+}

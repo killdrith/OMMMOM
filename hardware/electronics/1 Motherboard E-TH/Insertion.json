@@ -1,0 +1,52 @@
+{
+  "installed vs G": [],
+  "installed vs PCB": [],
+  "installed vs lower frame": [],
+  "installed vs wheel": [],
+  "installed vs rocker": [],
+  "installed vs encoder": [],
+  "installed vs Left cap": [],
+  "installed vs Right cap": [],
+  "milled": {},
+  "simplified outline": {},
+  "R1": {
+    "old board": [
+      1.0,
+      6.0
+    ]
+  },
+  "R2": {},
+  "R3": {},
+  "C1": {
+    "old board": [
+      0.25,
+      3.0
+    ]
+  },
+  "C2": {},
+  "J1": {},
+  "H4": {
+    "front USB": [
+      0.0,
+      14.0
+    ],
+    "board": [
+      7.25,
+      15.25
+    ],
+    "old board": [
+      7.25,
+      15.25
+    ],
+    "old bend": [
+      10.5,
+      21.5
+    ]
+  },
+  "trial opening": {
+    "old bend": [
+      10.5,
+      21.5
+    ]
+  }
+}

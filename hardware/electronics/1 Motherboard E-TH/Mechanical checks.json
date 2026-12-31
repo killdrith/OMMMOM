@@ -1,0 +1,32 @@
+{
+  "units": "mm",
+  "rocker poses": 25,
+  "ignored": "Original board, earlier plug and wire, old right front post, and intended Mill-Max mating contacts. Rear support gauges touch the board by design.",
+  "board": [
+    "Case support gauge | -18",
+    "Case support gauge | 18"
+  ],
+  "post": [],
+  "head": [],
+  "floor z at proposed post": 3.0,
+  "port needs opening": [
+    "shell"
+  ],
+  "R1 body": [],
+  "R1 leads": [],
+  "R1 tail 1": [],
+  "R1 tail 2": [],
+  "R2 body": [],
+  "R2 leads": [],
+  "R2 tail 1": [],
+  "R2 tail 2": [],
+  "J9 and pair start": [],
+  "pair under motherboard": [],
+  "pair right of J7": [],
+  "pair around rear edge": [],
+  "USB plug": [],
+  "wire bend": [],
+  "wire run": [],
+  "wire drop": [],
+  "controller": []
+}

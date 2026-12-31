@@ -1,0 +1,67 @@
+Ref.pad,Net (study E-TH),Module label,Assembly X,Assembly Y,Width,Height,Hole mm or slot,Side
+U1.R1,BAT_POS,B+,-7.62,-24.24,2.1,2.1,1.5,Through
+U1.R3,GND,GND,-7.62,-19.16,2.1,2.1,1.5,Through
+U1.R5,VCC_TRIAL,VCC,-7.62,-14.08,2.1,2.1,1.5,Through
+U1.R6,MIDDLE,P0.31,-7.62,-11.54,2.1,2.1,1.5,Through
+U1.R7,ENC_B,P0.29,-7.62,-9.0,2.1,2.1,1.5,Through
+U1.R8,ENC_A,P0.02,-7.62,-6.46,2.1,2.1,1.5,Through
+U1.R9,NRESET,P1.15,-7.62,-3.92,2.1,2.1,1.5,Through
+U1.R10,NCS,P1.13,-7.62,-1.38,2.1,2.1,1.5,Through
+U1.L1,GND,B-,7.62,-24.24,2.1,2.1,1.5,Through
+U1.L2,SCL,P0.06,7.62,-21.7,2.1,2.1,1.5,Through
+U1.L3,SDA,P0.08,7.62,-19.16,2.1,2.1,1.5,Through
+U1.L5,CLICK_RET,GND,7.62,-14.08,2.1,2.1,1.5,Through
+U1.L6,RIGHT,P0.17,7.62,-11.54,2.1,2.1,1.5,Through
+U1.L7,LEFT,P0.20,7.62,-9.0,2.1,2.1,1.5,Through
+U1.L8,MISO,P0.22,7.62,-6.46,2.1,2.1,1.5,Through
+U1.L9,MOSI,P0.24,7.62,-3.92,2.1,2.1,1.5,Through
+U1.L10,SCLK,P1.00,7.62,-1.38,2.1,2.1,1.5,Through
+U1.L11,MOT,P0.11,7.62,1.16,2.1,2.1,1.5,Through
+U1.L12,INT,P1.04,7.62,3.7,2.1,2.1,1.5,Through
+J1.1,RIGHT,,13.2,-17,1.5,1.5,0.8,Through
+J1.2,CLICK_RET,,13.2,-15,1.5,1.5,0.8,Through
+J1.3,LEFT,,13.2,-13,1.5,1.5,0.8,Through
+J2.1,GND,,-14.3,-11.8,1.5,1.5,0.8,Through
+J2.2,ENC_A,,-14.3,-13.8,1.5,1.5,0.8,Through
+J2.3,ENC_B,,-14.3,-15.8,1.5,1.5,0.8,Through
+J3.1,MIDDLE,,-13.1,-20.6,1.5,1.5,0.8,Through
+J3.2,GND,,-13.1,-22.6,1.5,1.5,0.8,Through
+J6.1,GND,,18.7,-18.2,1.5,1.5,0.8,Through
+J6.2,SCL,,18.7,-16.2,1.5,1.5,0.8,Through
+J6.3,SDA,,18.7,-14.2,1.5,1.5,0.8,Through
+J6.4,VCC_TRIAL,,18.7,-12.2,1.5,1.5,0.8,Through
+J6.5,INT,,18.7,-10.2,1.5,1.5,0.8,Through
+J4.1,MOT,,-12,15.0,2.6,2.1,1.5,Through
+J4.2,SCLK,,-12,12.5,2.6,2.1,1.5,Through
+J4.3,MOSI,,-12,10.0,2.6,2.1,1.5,Through
+J4.4,MISO,,-12,7.5,2.6,2.1,1.5,Through
+J4.5,NCS,,-12,5.0,2.6,2.1,1.5,Through
+J4.6,NRESET,,-12,2.5,2.6,2.1,1.5,Through
+J5.1,VCC_TRIAL,,11,10,2.5,2.1,1.5,Through
+J5.3,VCC_TRIAL,,11,7,2.1,2.45,1.5,Through
+J5.4,GND,,14,7,2.1,2.45,1.5,Through
+J7.1,GND,,1,-20.85,0.6,1.55,0,Bottom
+J7.2,No connection,,0,-20.85,0.6,1.55,0,Bottom
+J7.3,BAT_POS,,-1,-20.85,0.6,1.55,0,Bottom
+J7.M-2,No connection,,-2.3,-24.675,1.2,1.8,0,Bottom
+J7.M2,No connection,,2.3,-24.675,1.2,1.8,0,Bottom
+J8.1,USB_RETURN,,-7.75,47.4,0.88,1.5,0,Bottom
+J8.2,USB_5V,,-6.52,47.4,0.72,1.5,0,Bottom
+J8.3,CC1,,-5.5,47.4,0.6,1.5,0,Bottom
+J8.4,CC2,,-4.5,47.4,0.6,1.5,0,Bottom
+J8.5,USB_5V,,-3.48,47.4,0.72,1.5,0,Bottom
+J8.6,USB_RETURN,,-2.25,47.4,0.88,1.5,0,Bottom
+J8.S1,USB_RETURN,,-9.32,48.5,1.15,1.95,"(0.5, 1.2)",Through
+J8.S2,USB_RETURN,,-9.32,52.4,1.15,1.95,"(0.5, 1.2)",Through
+J8.S3,USB_RETURN,,-0.68,48.5,1.15,1.95,"(0.5, 1.2)",Through
+J8.S4,USB_RETURN,,-0.68,52.4,1.15,1.95,"(0.5, 1.2)",Through
+R1.1,CC1,,-6.61,44.38,1.8,1.8,0.8,Through
+R1.2,USB_RETURN,,-10.31,34.918,1.8,1.8,0.8,Through
+R2.1,CC2,,-3.6,44.38,1.8,1.8,0.8,Through
+R2.2,USB_RETURN,,-7.3,34.918,1.8,1.8,0.8,Through
+H1.1,No connection,,-18.7,-23,2.3,2.3,2.3,Through
+H2.1,No connection,,18.7,-23,2.3,2.3,2.3,Through
+H3.1,No connection,,-11.65,-7.65,2.3,2.3,2.3,Through
+H4.1,No connection,,14.64,-6.2,2.3,2.3,2.3,Through
+J9.1,USB_5V,,-1.35,2.52,2.5,1.45,0,Bottom
+J9.2,USB_RETURN,,1.55,4.05,2.5,1.45,0,Bottom

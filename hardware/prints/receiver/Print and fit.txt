@@ -1,0 +1,33 @@
+OMMMOM   /   Receiver A
+37.4 x 23.8 x 10.8 mm assembled
+
+Print one tray and one lid at 100% in the supplied orientations.
+Start with PETG, a 0.4 mm nozzle, 0.20 mm layers including the first,
+three walls and no supports. Use variable line widths for the face.
+Print the lid on a separate plate for a manual filament change.
+Use black through 1.80 mm (9 layers), then orange from the first
+raised layer (Z 2.00 mm through 2.40 mm). Check the slicer preview.
+The badge and grip bars are part of the lid. One colour works too.
+
+Fit check
+Designed around a headerless 32.92 x 17.94 mm Pro Micro, based on the
+mouse board measurement. The receiver has not been measured separately.
+The cavity is 33.6 x 18.6 mm. At the support ledges the PCB underside
+sits 2.2 mm above the inner floor with 4.0 mm from PCB underside to lid.
+With a 1.6 mm board that leaves 2.4 mm for components above the board.
+Check connector and component heights before committing to the fit.
+
+Assembly
+1. Test the slide empty. With the open USB end facing you, feed the
+   plain end of the lid into the tracks, icon up, grip bars toward you.
+   Push away until both bumps seat. Slide back out using the bars.
+   If tight, check for first-layer flare or strings in the channels.
+2. With the receiver unplugged, place the component side up and USB-C
+   toward you. Tuck the left long edge under the deeper tabs first.
+   Ease the other edge down onto the ledges and centre the PCB.
+   Don't force the board or flex it against the tabs.
+3. Check that the plug seats fully with the lid off, then disconnect
+   the cable, slide the lid closed and reconnect. If the lid drags
+   on any part, stop. Slide the lid off for access to RST and GND.
+
+First fit prototype. No screws, glue or metal hardware required.

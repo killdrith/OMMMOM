@@ -1,0 +1,70 @@
+OMMMOM   /   E-TH motherboard   /   Makera Z1 prototype
+========================================================
+Create seven operations in Makera Studio. Check the preview before cutting.
+
+E-TH Copper up - V and drills.dxf
+  Uses the previous T4 V-bit and PCB drills. Layer 06 drills slot ends.
+  Layer 07 includes V compensation. Finish the slots and bevel by hand.
+
+SETUP
+Single-sided FR4, 70 mm along X, 100 mm along Y, 1.40 mm thick.
+Use a spoilboard. Keep the sheet flat and support the narrow USB arm.
+XY zero at front left of stock, Z zero on probed copper. Import in mm,
+100% scale. Keep all layers together. Copper up, already mirrored.
+Centre all layers together on X35 Y50. V path limits in mm are
+X12.408 to 57.592 and Y9.408 to 90.592. Check clamp positions.
+Allow cutter and clamp clearance. Recheck Z when changing tools.
+The 6 sensor sockets are on the right, USB at the far end. Verify the
+two rear mounting holes are 37.40 mm apart. The finished copper face is
+44 x 80 mm. The compensated V path measures 45.184 x 81.184 mm.
+Keep the imported size.
+
+OPERATIONS IN ORDER
+01  25 closed isolation vectors. 2D Contour, On Vector, offset zero.
+02  One open serpentine antenna clear. Same settings, On Vector.
+    Both use the prior T4 30 degree included V-bit, 0.30 mm flat,
+    0.05 mm total depth in one pass, 12000 rpm, 500 mm/min feed,
+    200 mm/min plunge. No ramp, lead-in, tabs or smoothing.
+    Test on scrap first. Target kerf 0.327 mm. Check full isolation
+    without widening the grooves. The narrowest J8 gap is 0.36 mm.
+    Use surface probing across the whole length. Preserve nearby
+    parallel paths. Inspect the six contacts under magnification.
+03  Drill 17 x 0.80 mm, harnesses and axial resistor leads.
+04  Drill 28 x 1.50 mm, Pro Micro and sensor sockets.
+05  Drill 4 x 2.30 mm, frame mounts.
+    Drill on centres. Use the matching PCB drill presets. Allow for
+    actual sheet thickness and tip length so the full diameter exits
+    into the spoilboard. Verify depths individually, especially 2.30.
+06  J8 only. Drill eight 0.50 mm holes in four pairs. After milling,
+    remove the 0.20 mm webs with a fine slot file or jeweller's saw.
+    Never move a drill sideways or use the V-bit to cut these slots.
+    Target four 0.50 x 1.20 mm slots. Check the individual pads.
+07  Cut perimeter LAST. Support arm and body separately. Use holding
+    tabs on straight runs including the arm, away from J8 and notches.
+    Start with six 2.4 mm wide x 0.55 mm high tabs. Check retention.
+    T4 as above, On Vector, ZERO additional offset.
+    Only for 1.40 mm sheet, 1.65 mm total depth, step down 0.10 mm,
+    12000 rpm, feed 100 mm/min, plunge 40 mm/min, 1 degree ramp over
+    10 mm on a long straight. Check cutting length and tab preview.
+    The copper face is nominal. The bottom flares by 0.375 mm per
+    side. Dress the bevel back flush for fit, especially at the nose.
+    Inspect the underside and corners before trying the frame.
+
+CHECKS
+DXF readback verified 49 regular holes and 8 slot ends.
+The ideal 0.327 mm cut kept 25 distinct connected
+copper groups including the three isolated J7 lands. Antenna clear
+passed. Preview assumes finished slots and profile. Tool runout,
+actual Z, tool presets and machine motion have not been tested.
+Deburr and check for copper slivers, especially between J8 pads.
+Use continuity checks on the bare board before fitting components.
+J8 contacts from left to right in copper-up view, nose at top:
+USB return, USB 5V, CC2, CC1, USB 5V, USB return. Shell to USB return.
+Check return and 5V are isolated, each CC independent. J9 is the
+separate two-wire link to the controller USB plug.
+
+Trial footprint from the seller drawing. Verify 8.64 mm across tabs,
+3.90 mm row spacing, contacts, seating and cable reach on arrival.
+Drawing calls for 1.60 +/- 0.10 mm stock. This project uses 1.40 mm.
+The existing H4 shell still needs front clearance. Do not force it.
+Check J7 connector and polarity, pack and charging before battery use.

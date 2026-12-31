@@ -1,0 +1,19 @@
+E-TH motherboard   /   As assembled
+
+J7 faces outward. The battery plug was repinned for this board. Confirm
+polarity before connecting any replacement battery. The front USB-C
+connection is charge-only. Use the Pro Micro directly for USB diagnostics.
+
+Thumb keypad Rev C is wired directly to J1 pads. The motherboard end
+plugs into J6. Use the E-TH connection order below. The Rev B mapping
+in the keypad fabrication notes applies to a different motherboard.
+
+J6 to J1   1 GND    2 SCL    3 SDA    4 3.3 V    5 INT
+
+Repair on the assembled unit
+An open SCL path was repaired with a short jumper from the thumb PCB
+SCL connection (J1 pad 2) to PCA9555D leg 22. Operation was restored.
+This duplicates the designed net. It is a repair on this board and does
+not require a layout change or a jumper on a good board.
+With USB and battery disconnected, check Pro Micro 006 to leg 22 and
+008 to leg 23. See the continuity diagram in 5 Thumb keypad C.

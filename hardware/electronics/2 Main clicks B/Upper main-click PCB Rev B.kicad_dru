@@ -1,0 +1,7 @@
+(version 1)
+(rule "Isolation clearance"
+  (constraint clearance (min 0.40mm)))
+(rule "Copper to V-cut outline"
+  (constraint edge_clearance (min 0.65mm)))
+(rule "Clearance to drilled holes"
+  (constraint hole_clearance (min 0.38mm)))

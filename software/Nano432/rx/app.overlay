@@ -1,0 +1,12 @@
+/ {
+	hid_dev_0: hid_dev_0 {
+		compatible = "zephyr,hid-device";
+		label = "HID0";
+		protocol-code = "none";
+		in-polling-period-us = <1000>;
+		in-report-size = <64>;
+	};
+};
+
+/* nice!nano UF2 0.6.0 application window */
+&code_partition { reg = <0x26000 0x87000>; };

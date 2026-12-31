@@ -1,0 +1,71 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T16:30:25-0600",
+    "kicad_version": "9.0.7",
+    "schematic_parity": [],
+    "source": "Thumb keypad Rev C.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'BareSideLink_1wire' does not match copy in library 'ThumbKeypadC'.",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 67.35,
+                        "y": 65.4
+                    },
+                    "uuid": "00166401-764a-42bd-996f-ee99893941c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'BareSideLink_1wire' does not match copy in library 'ThumbKeypadC'.",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 70.05,
+                        "y": 69.15
+                    },
+                    "uuid": "503b180e-0144-47f6-aecd-2a91337a1d63"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'BareSideLink_1wire' does not match copy in library 'ThumbKeypadC'.",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 61.35,
+                        "y": 59.4
+                    },
+                    "uuid": "7e55bdf1-9053-4849-9466-cb75a085a841"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'BareSideLink_1wire' does not match copy in library 'ThumbKeypadC'.",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 54.3,
+                        "y": 76.35
+                    },
+                    "uuid": "f9a1dcbd-589f-42bf-89ff-ea7ea8ba2777"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

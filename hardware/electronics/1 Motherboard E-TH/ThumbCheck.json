@@ -1,0 +1,74 @@
+{
+  "thumb plug offset 0": {},
+  "thumb plug offset 2.03": {},
+  "2 mm wire offset 0": {},
+  "2 mm wire offset 2.03": {},
+  "4 mm wire offset 0": {
+    "lower frame": [
+      1.5,
+      5.0
+    ],
+    "board": [
+      9.75,
+      12.5
+    ]
+  },
+  "4 mm wire offset 2.03": {
+    "lower frame": [
+      2.0,
+      4.0
+    ]
+  },
+  "6 mm wire offset 0": {
+    "lower frame": [
+      1.5,
+      6.0
+    ],
+    "J2": [
+      8.75,
+      29.5
+    ],
+    "board": [
+      9.75,
+      13.5
+    ]
+  },
+  "6 mm wire offset 2.03": {
+    "lower frame": [
+      2.0,
+      6.0
+    ],
+    "board": [
+      11.0,
+      13.25
+    ]
+  },
+  "8 mm wire offset 0": {
+    "lower frame": [
+      1.5,
+      9.25
+    ],
+    "J2": [
+      8.75,
+      30.5
+    ],
+    "board": [
+      9.75,
+      14.5
+    ]
+  },
+  "8 mm wire offset 2.03": {
+    "lower frame": [
+      2.0,
+      7.0
+    ],
+    "J2": [
+      9.75,
+      30.0
+    ],
+    "board": [
+      11.0,
+      14.5
+    ]
+  }
+}

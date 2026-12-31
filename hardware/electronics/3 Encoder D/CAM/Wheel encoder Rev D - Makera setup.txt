@@ -1,0 +1,51 @@
+Wheel encoder Rev D | Makera Z1 setup
+=====================================
+
+Open Wheel encoder Rev D - Makera Z1.mks in Makera Studio. It
+contains only the replacement encoder daughterboard and uses the
+mirrored Wheel encoder Rev D - Copper up.dxf. The middle-click PCB
+carries over from Rev A.
+
+The project is set up for 45 x 32 x 1.40 mm single-sided FR4,
+copper up, on a spoilboard. Set XY zero at stock front-left and
+Z zero on the probed copper.
+
+The project contains these five operations.
+
+1. ISOLATION_ON_VECTOR
+   Five closed loops. 2D Contour, On Vector, offset 0. Use the same
+   T4 30 degree V-bit with 0.30 mm flat tip, to 0.05 mm depth.
+   12000 rpm, 500 mm/min feed, 200 mm/min plunge, 0.10 mm
+   step-down. Ramp and tabs off.
+
+2. DRILL_1MM
+   Five circles. 2D Drilling with the 1.00 mm drill, to 1.70 mm.
+   10000 rpm and 200 mm/min plunge. Three are encoder pins and
+   two are M2 pilots.
+
+3. DRILL_PH_0P8MM
+   Three circles. 2D Drilling with the 0.80 mm drill, to 1.70 mm.
+   10000 rpm and 200 mm/min plunge.
+
+4. ENCODER_TAB_SLOTS_ON_VECTOR
+   Two narrow closed loops. 2D Contour, On Vector, offset 0.
+   Same T4 V-bit, 1.65 mm depth and 0.10 mm step-down. 12000 rpm,
+   feed 100 mm/min, plunge 40 mm/min. Ramp and tabs off.
+
+5. PERIMETER_ENCODER_ON_VECTOR
+   One closed loop. 2D Contour, On Vector, offset 0. The DXF has
+   the perimeter tool-center allowance built in. Same T4 V-bit,
+   1.65 mm depth and 0.10 mm step-down. 12000 rpm, feed 100 mm/min,
+   plunge 40 mm/min. Use the previous 1 degree, 10 mm ramp and
+   four 2.40 mm wide x 0.55 mm high tabs. Check their positions in
+   the preview on the new outline.
+
+The previous Z1 job used 15 mm clearance height and 3 mm retract.
+Check the preview for five isolation loops, eight drill centers,
+two slots and one compensated perimeter.
+
+Enlarge only the two M2 pilot holes by hand to 2.35 mm with backing.
+The copper-up coordinates are X13.36 Y4.40 and X9.53 Y4.40.
+Keep the through-hole components on the fiberglass face and make
+the solder joints on the copper. Check all three signal paths and
+verify isolation between them before wiring the encoder.

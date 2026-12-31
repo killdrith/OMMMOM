@@ -1,0 +1,65 @@
+(footprint "BareSideLink_1wire"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b817d144-6e6d-4866-b142-8f98e9f98d83")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BareSideLink_1wire"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fbeaa292-9344-4621-9dec-2f5383fac982")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "07e85908-0da0-4e9a-9328-2dec4d0ccb1a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "807a9bff-0e19-408d-85e4-c16c0254179f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_bom)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 0.78 0.78)
+		(drill 0.4)
+		(layers "F.Cu" "F.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "f401255a-e8a8-49e7-94c1-c728ea9cca94")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,14 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T16:29:55-0600",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/106dea7f-f90d-5be7-87e8-dad12734e1c4",
+            "violations": []
+        }
+    ],
+    "source": "Thumb keypad Rev C.kicad_sch"
+}

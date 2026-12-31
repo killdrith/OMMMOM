@@ -1,0 +1,22 @@
+Use the 14 files in 1 Main parts once each, including both 04 files.
+Choose one flat J or angled P buckle to match the strap width.
+See 2 Choose one buckle for threading instructions.
+The H3 file prints all nine thumb buttons.
+
+Slice at 100% in millimetres. Place parts individually. Preserve the four
+bosses below the shell rim. Keep support marks off the screw threads, pin
+bores and skate seats. Check fit after curing. The front opening is split
+across the tray and shell. Compare the port close-up in 3 Assembly.
+Check the flatness of the empty tray, then snug the screws diagonally.
+Eight 6 mm skates sit in 0.50 mm recesses.
+
+Use the 10 mm carriage, left 0.46 mm and right 1.65 mm switch seats.
+Fit the guide slot toward the nose and its bridge toward the pivot.
+Install both Resin R caps on the carriage before seating the base.
+Guide the front tabs under the shell rim from inside. Never force the
+rods or clamp a misaligned joint with the screws. Verify free release
+and wheel travel before powering up. Check wiring and battery clearance.
+
+The Tray S USB-C support is 12.15 mm above the base underside. Check
+physical support at the front of the board before inserting a cable.
+Verify fit of the cured parts and strap before use.

@@ -1,0 +1,49 @@
+Upper main-click PCB Rev B | Makera setup
+========================================
+
+Open Upper main-click PCB Rev B - Makera Z1.mks for the
+generated job. Its tool numbers are T4 for the 30-degree V-bit,
+T5 for the 1.00 mm drill and T1 for the 0.80 mm drill.
+
+To rebuild the project, import Upper main-click PCB Rev B - Copper up.dxf as a
+millimetre 2D model and preserve the positions of its four layers.
+Use 45 x 32 x 1.40 mm single-sided FR4, copper up on a spoilboard.
+Set XY zero at the front-left corner of the stock and Z zero on
+the copper. The DXF has the required reflection already applied.
+Probe the copper surface for the shallow isolation cut.
+
+Make four operations in this order. Start depths are zero. In the
+verified V18 setup the clearance was 15 mm and retract 3 mm.
+
+1. ISOLATION_ON_VECTOR
+   Select five closed loops and make a 2D Contour, On Vector,
+   offset zero. Use the Mixer 30-degree V-bit, 0.30 mm flat tip,
+   to 0.05 mm depth, 12,000 rpm, feed 500 mm/min, plunge
+   200 mm/min. Set step-down 0.10 mm and leave ramp and tabs off.
+
+2. DRILL_1MM
+   Select eight circles and make a 2D Drilling path using the
+   1.00 mm drill. Use depth 1.70 mm, 10,000 rpm and drilling
+   feed 200 mm/min. These are six Huano holes and two M2 pilots.
+   The two mounting pilots are X5.10 Y18.30 and X34.10 Y18.30.
+
+3. DRILL_PH_0P8MM
+   Select the three circles at Y19.75 and make a 2D Drilling
+   path using the 0.80 mm drill. Use depth 1.70 mm, 10,000 rpm
+   and drilling feed 200 mm/min. Check that this path and the
+   1.00 mm drilling path use distinct tool entries.
+
+4. PERIMETER_ON_VECTOR
+   Select one closed profile and make a 2D Contour, On Vector,
+   offset zero. The profile already includes the compensation
+   for the V-bit at the bottom of the stock. Use the same 30-degree
+   V-bit to 1.65 mm depth, step-down 0.10 mm, 12,000 rpm, feed
+   100 mm/min and plunge 40 mm/min. Use the 1-degree, 10 mm ramp
+   from V18. Set four 2.40 mm wide tabs 0.55 mm above full depth.
+   About 0.30 mm of FR4 will remain at each tab peak.
+
+Generate and preview the operations in Makera. The top view should
+show 11 holes, five isolation loops and a perimeter with four tabs.
+Make sure the two drill sizes have the expected centers in Preview.
+After machining, support the board on backing and enlarge just the
+two mounting pilots by hand to 2.35 mm.
